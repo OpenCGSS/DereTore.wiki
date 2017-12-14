@@ -20,5 +20,5 @@ JacketCreator.exe --image <image file> -o <output bundle> [--song <song ID>] [--
 # Examples
 
 ```plain
-JacketCreator.exe --image jacket.png -o song_2021.unity3d --song 2021 --path_id_s 1234567890123 --path_id_m 55555555555555
+JacketCreator.exe --image jacket.png -o jacket_2021.unity3d --song 2021 --path_id_s 1234567890123 --path_id_m 55555555555555
 ```
