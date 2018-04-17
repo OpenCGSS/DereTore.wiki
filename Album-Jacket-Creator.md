@@ -2,7 +2,7 @@ _**Help & update needed**_
 
 Album Jacket Creator is used to create album jackets. After replacing the original jackets (*with the same song name!*), you can enjoy jackets with custom images.
 
-*After CGSS version 3.0.3, the version of Unity used is updated so created jackets are probably not recognized.*
+*After CGSS version 3.0.3, the version of Unity used is updated but it can still recognize created jackets.*
 
 # Usage
 
