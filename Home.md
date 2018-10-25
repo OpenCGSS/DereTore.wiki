@@ -11,4 +11,5 @@ Welcome to the DereTore wiki!
 - [LZ4 Utility](LZ4-Utility)
 - [Music Toolchain](Music-Toolchain)
 - [Score Viewer](Score-Viewer)
+- [Batch Converter for HCA in ACB](Batch-Converter-for-HCA-in-ACB)
 - and a new version of [Starlight Director](https://github.com/hozuki/StarlightDirector)
