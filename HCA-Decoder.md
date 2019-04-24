@@ -15,6 +15,7 @@ Options:
   -e, --no-header       (Default: False) Do not emit wave header
   --overrides-cipher    (Default: False) Overrides original cipher type
   -c, --cipher          (Default: 0) Overridden cipher type
+  --key-mod             (Default: 0) Key modifier (for ACB v1.30+)
 ```
 
 # Arguments
@@ -33,5 +34,6 @@ Options:
 ```plain
 hca2wav some_hca.hca
 hca2wav some_hca.hca -a 01234567 -b 89abcdef
+hca2wav some_hca.hca -a 01234567 -b 89abcdef --key-mod a1b2
 hca2wav some_hca.hca -o other_wav.wav --overrides-cipher -c 0
 ```
